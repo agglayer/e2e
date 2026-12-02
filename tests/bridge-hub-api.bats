@@ -103,7 +103,7 @@ setup() {
         --rpc-url "$l2_rpc_url" \
         --value "$bridge_amount" \
         --token-address "$weth_address" \
-        --gas-limit 500000 \
+        --gas-limit 750000 \
         --pretty-logs=false 2>&1)
     echo "$output"
 
