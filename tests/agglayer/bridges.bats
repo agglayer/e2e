@@ -92,7 +92,7 @@ _fund_claim_tx_manager() {
             --rpc-url "$l2_rpc_url" \
             --value "$bridge_amount" \
             --token-address "$weth_address" \
-            --gas-limit 500000
+            --gas-limit 750000
 
     tmp_file=$(mktemp)
     cast rpc --rpc-url "$agglayer_rpc_url" interop_getLatestPendingCertificateHeader "$l2_network_id" > "$tmp_file"
